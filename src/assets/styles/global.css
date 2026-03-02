@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+ul, ol, li {
+    list-style: none;
+
+    &:hover {
+        transform: translateX(10px);
+    }
+}
+
+
+a, Link {
+    text-decoration: none;
+    cursor: pointer;
+
+    &:hover {
+        filter: invert(1);
+    }
+}
+
+
+button {
+    cursor: pointer;
+
+    &:hover {
+        filter: invert(1);
+    }
+}

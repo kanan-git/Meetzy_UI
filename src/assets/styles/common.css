@@ -1,0 +1,22 @@
+.container {
+    display: flex;
+}
+
+
+.section {
+    width: min(1280px, 98%);
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+
+.card {}
+
+
+.extension {}
+
+
+.modal {}
+
+
+.dropdown {}
